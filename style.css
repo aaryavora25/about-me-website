@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: lightblue;
+    text-align: center;
+}
+
+ul{
+    list-style-position: inside;
+}
+
+h1{
+color: darkblue;
+}
+h2{
+    color: darkslateblue;
+}
+p{
+    font-size: 18px;
+}
+ul{
+    font-size: 18px;
+}
+
+img{
+    border-radius: 10px;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 8px;
+}
